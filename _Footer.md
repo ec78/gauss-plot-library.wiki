@@ -1,2 +1,1 @@
-For questions contact erica@aptech.com
-#Last updated: January 12th, 2018
+Page was last updated on January 12th, 2018. For questions or comments contact erica@aptech.com
